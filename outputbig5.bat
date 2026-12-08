@@ -295,8 +295,8 @@ python BGIScriptInserter_Lib.py ./source/Slash ./big5/Slash.txt  ./outputbig5/Sl
 python BGIScriptInserter_Lib.py ./source/SetupForBSView ./big5/SetupForBSView.txt  ./outputbig5/SetupForBSView
 
 
-copy .\BIG5PIC\*. .\outputbig5
-copy .\sysprg_big5\*._bp .\outputbig5
+copy .\BIG5PIC .\outputbig5
+copy .\sysprg_big5 .\outputbig5
 
 
 @pause

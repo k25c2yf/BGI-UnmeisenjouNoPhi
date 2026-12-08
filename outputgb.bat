@@ -295,8 +295,8 @@ python BGIScriptInserter_Lib.py ./source/Slash ./gbk/Slash.txt  ./outputgbk/Slas
 python BGIScriptInserter_Lib.py ./source/SetupForBSView ./gbk/SetupForBSView.txt  ./outputgbk/SetupForBSView
 
 
-copy .\gbkPIC\*. .\outputgbk
-copy .\sysprg_gbk\*._bp .\outputgbk
+copy .\gbkPIC\ .\outputgbk
+copy .\sysprg_gbk\ .\outputgbk
 
 
 @pause
