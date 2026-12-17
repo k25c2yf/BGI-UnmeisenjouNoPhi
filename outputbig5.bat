@@ -293,6 +293,7 @@ python BGIScriptInserter_Lib.py ./source/SetupForEtc ./big5/SetupForEtc.txt  ./o
 python BGIScriptInserter_Lib.py ./source/SetupForTIPS ./big5/SetupForTIPS.txt  ./outputbig5/SetupForTIPS
 python BGIScriptInserter_Lib.py ./source/Slash ./big5/Slash.txt  ./outputbig5/Slash
 python BGIScriptInserter_Lib.py ./source/SetupForBSView ./big5/SetupForBSView.txt  ./outputbig5/SetupForBSView
+python StringsDB_insert.py ./source/StringsDB ./big5/StringsDB.txt ./outputbig5/StringsDB --encoding utf-8
 
 
 copy .\BIG5PIC .\outputbig5

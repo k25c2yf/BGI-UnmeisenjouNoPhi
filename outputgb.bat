@@ -293,6 +293,7 @@ python BGIScriptInserter_Lib.py ./source/SetupForEtc ./gbk/SetupForEtc.txt  ./ou
 python BGIScriptInserter_Lib.py ./source/SetupForTIPS ./gbk/SetupForTIPS.txt  ./outputgbk/SetupForTIPS
 python BGIScriptInserter_Lib.py ./source/Slash ./gbk/Slash.txt  ./outputgbk/Slash
 python BGIScriptInserter_Lib.py ./source/SetupForBSView ./gbk/SetupForBSView.txt  ./outputgbk/SetupForBSView
+python StringsDB_insert.py ./source/StringsDB ./gbk/StringsDB.txt ./outputgbk/StringsDB --encoding utf-8
 
 
 copy .\gbkPIC\ .\outputgbk
